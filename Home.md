@@ -1,6 +1,6 @@
 # Welcome to the Trellio wiki!
-
 ![Trellio logo](https://www.google.co.in/url?sa=i&url=https%3A%2F%2Fen.wikiversity.org%2Fwiki%2FFile%3ACollaboration_logo_V2.svg&psig=AOvVaw0G7Pa7cxE3C0-QFyUaX8Dr&ust=1608742768714000&source=images&cd=vfe&ved=0CAIQjRxqFwoTCKjgif2H4u0CFQAAAAAdAAAAABAD)
+
 
 ## About Trellio
 
